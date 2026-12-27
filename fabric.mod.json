@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "luckyblock",
+  "version": "1.0.0",
+  "name": "Lucky Block",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.lucky.LuckyMod"],
+    "client": ["com.lucky.LuckyClient"]
+  },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
